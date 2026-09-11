@@ -4,7 +4,7 @@ Umbrella telemetry for the MauiEssentials suite. One registration fans health, n
 
 Repository: https://github.com/nuvyntralabs/Plugin.Maui.Observability
 NuGet: https://www.nuget.org/packages/Plugin.Maui.Observability
-Paper: https://niladripadhy.vercel.app/opensource/plugin-maui-observability
+Paper: https://nuvyntralabs.github.io/packages/plugin-maui-observability/
 Catalog: https://github.com/nuvyntralabs/MauiEssentials
 License: MIT
 
